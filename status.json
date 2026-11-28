@@ -1,5 +1,5 @@
 {
- "changed": "2026-11-28T15:15+00:00",
+ "changed": "2026-11-28T22:10+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -67,7 +67,7 @@
   },
   "C4": {
    "name": "Nachtweidebahn",
-   "s": "closed"
+   "s": "open"
   },
   "C5": {
    "name": "Lange Wandbahn",
@@ -95,7 +95,7 @@
   },
   "E4": {
    "name": "Gampenbahn",
-   "s": "closed"
+   "s": "open"
   },
   "E5": {
    "name": "Piz Val Grondabahn",
@@ -182,7 +182,7 @@
    "s": "closed"
   }
  },
- "resortUpdate": "2026-11-28T16:06:13",
+ "resortUpdate": "2026-11-28T23:06:33",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -274,7 +274,7 @@
   },
   "2a|red": {
    "name": "Idalp - Nachtweide valley",
-   "s": "closed"
+   "s": "open"
   },
   "2b|blue": {
    "name": "ideal for beginners",
@@ -294,19 +294,19 @@
   },
   "32|red": {
    "name": "Höllspitz - Restaurant Schwarzwand",
-   "s": "closed"
+   "s": "open"
   },
   "33|black": {
    "name": "Palinkopf - Paznauner Thaya",
-   "s": "closed"
+   "s": "open"
   },
   "34|black": {
    "name": "Höllspitz - Bodenalpbahn Bergstation",
-   "s": "closed"
+   "s": "open"
   },
   "34|red": {
    "name": "Höllspitz - Bodenalpbahn Bergstation",
-   "s": "closed"
+   "s": "open"
   },
   "35|black": {
    "name": "Höllspitz - Paznauner Thaya",
@@ -346,11 +346,11 @@
   },
   "40c|red": {
    "name": "Gampenalp",
-   "s": "closed"
+   "s": "open"
   },
   "40|red": {
    "name": "Palinkopf - Gampenalp",
-   "s": "closed"
+   "s": "open"
   },
   "41|black": {
    "name": "Palinkopf - Piz Val Gronda Tal",
