@@ -1,5 +1,5 @@
 {
- "changed": "2026-11-28T22:10+00:00",
+ "changed": "2026-11-29T15:16+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -182,7 +182,7 @@
    "s": "closed"
   }
  },
- "resortUpdate": "2026-11-28T23:06:33",
+ "resortUpdate": "2026-11-29T16:05:01",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -382,7 +382,7 @@
   },
   "60|blue": {
    "name": "Alp Trida - Samnaun Laret",
-   "s": "closed"
+   "s": "open"
   },
   "61|red": {
    "name": "Grivaleabahn valley - Samnaun Laret",
