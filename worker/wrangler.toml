@@ -1,0 +1,7 @@
+name = "ischgl-lift-status-cron"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# every 15 minutes, 06:00-16:45 UTC (07:00-17:45 Ischgl winter time), Nov-May
+crons = ["*/15 6-16 * 11,12,1,2,3,4,5 *"]

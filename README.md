@@ -45,6 +45,16 @@ As a backup, a GitHub Action (`.github/workflows/lift-status.yml`) runs `fetch_s
 
 You can also start the workflow by hand: **Actions → Lift & piste status → Run workflow**.
 
+`status.json` also has `openedToday`: the lifts and pistes open now that weren't open at the last run of the previous day (`days.json` keeps what was open at the end of each of the last 10 days, Ischgl time).
+
+### Running it on time (Cloudflare cron)
+
+GitHub's schedule only ran 1–2 times a day, so `worker/` is a tiny Cloudflare Worker that starts the workflow every 15 minutes. One-time setup:
+
+1. GitHub → Settings → Developer settings → Fine-grained tokens → Generate: repository `Kevin9131/ischgl-map` only, permission **Actions: Read and write**, expiry 1 year.
+2. In `worker/`: `npx wrangler login`, then `npx wrangler secret put GITHUB_TOKEN` (paste the token), then `npx wrangler deploy`.
+3. Check after 15 minutes: Actions tab shows `workflow_dispatch` runs.
+
 ### WhatsApp alerts (optional)
 
 The status job can send you a WhatsApp message when a lift or piste opens that wasn't open the day before. It uses the free [CallMeBot](https://www.callmebot.com/blog/free-api-whatsapp-messages/) API for personal use.

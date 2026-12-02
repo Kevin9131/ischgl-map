@@ -35,6 +35,8 @@ CODES = {
  "P2": ["Förderband Musella 1"], "P3": ["Förderband Musella 2"],
 }
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "status.json")
+# what was open at the end of each of the last days (Ischgl time), to say what opened today
+DAYS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "days.json")
 LETTER = {"E": "blue", "M": "red", "S": "black"}  # easy / medium / schwer
 
 
@@ -195,7 +197,8 @@ def main():
                     print("page failed:", u, e, file=sys.stderr)
     if len(lifts) < 20:
         sys.exit(f"page layout changed? only {len(lifts)} lifts found; keeping old status.json")
-    new = {"source": src, "resortUpdate": upd, "lifts": lifts, "slopes": slopes}
+    new = {"source": src, "resortUpdate": upd, "lifts": lifts, "slopes": slopes,
+           "openedToday": opened_today(lifts, slopes)}
     old = {}
     if os.path.exists(OUT):
         try:
@@ -203,7 +206,7 @@ def main():
         except Exception:
             pass
     notify_new_openings(lifts, slopes, upd)
-    same = all(old.get(k) == new[k] for k in ("resortUpdate", "lifts", "slopes"))
+    same = all(old.get(k) == new[k] for k in ("resortUpdate", "lifts", "slopes", "openedToday"))
     n_open = sum(v["s"] == "open" for v in lifts.values())
     print(f"{n_open}/{len(lifts)} lifts open, {sum(v['s']=='open' for v in slopes.values())}/{len(slopes)} pistes open, resort update {upd}")
     if same:
@@ -213,6 +216,35 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(new, f, ensure_ascii=False, indent=1, sort_keys=True)
     print("status.json updated")
+
+
+# ---------------- opened today vs yesterday ----------------
+# days.json keeps, per Ischgl date, what was open at the last run that day (last 10 days).
+# "Opened today" = open now, but not open at the last run of the most recent earlier day.
+def opened_today(lifts, slopes):
+    from zoneinfo import ZoneInfo
+    today = datetime.datetime.now(ZoneInfo("Europe/Vienna")).date().isoformat()
+    try:
+        days = json.load(open(DAYS, encoding="utf-8"))
+    except Exception:
+        days = {}
+    days[today] = {
+        "lifts": sorted(k for k, v in lifts.items() if v["s"] == "open"),
+        "slopes": sorted(k for k, v in slopes.items() if v["s"] == "open"),
+    }
+    days = {d: days[d] for d in sorted(days)[-10:]}
+    with open(DAYS, "w", encoding="utf-8") as f:
+        json.dump(days, f, ensure_ascii=False, indent=1, sort_keys=True)
+    before = [d for d in days if d < today]
+    if not before:
+        return {"day": today, "since": None, "lifts": [], "slopes": []}
+    prev = days[before[-1]]
+    return {
+        "day": today,
+        "since": before[-1],
+        "lifts": [k for k in days[today]["lifts"] if k not in prev["lifts"]],
+        "slopes": [k for k in days[today]["slopes"] if k not in prev["slopes"]],
+    }
 
 
 # ---------------- WhatsApp alerts (CallMeBot) ----------------

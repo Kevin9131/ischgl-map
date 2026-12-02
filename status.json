@@ -182,6 +182,21 @@
    "s": "closed"
   }
  },
+ "openedToday": {
+  "day": "2026-12-02",
+  "lifts": [
+   "G2"
+  ],
+  "since": "2026-12-01",
+  "slopes": [
+   "1a|red",
+   "1|red|low",
+   "2b|blue",
+   "4a|black",
+   "80a|blue",
+   "80|red"
+  ]
+ },
  "resortUpdate": "2026-12-02T20:42:32",
  "slopes": {
   "10|red": {
