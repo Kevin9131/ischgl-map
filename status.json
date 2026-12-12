@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-12T12:38+00:00",
+ "changed": "2026-12-12T21:46+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -75,7 +75,7 @@
   },
   "D1": {
    "name": "Palinkopfbahn",
-   "s": "open"
+   "s": "closed"
   },
   "D2": {
    "name": "Zeblasbahn",
@@ -163,7 +163,7 @@
   },
   "O2": {
    "name": "Blais Grondalift",
-   "s": "closed"
+   "s": "open"
   },
   "O4": {
    "name": "Viderjochbahn 2",
@@ -182,7 +182,7 @@
    "s": "closed"
   }
  },
- "resortUpdate": "2026-12-12T13:29:37",
+ "resortUpdate": "2026-12-12T22:40:43",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
