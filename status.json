@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-11T23:00+00:00",
+ "changed": "2026-12-12T09:07+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -31,7 +31,7 @@
   },
   "B4": {
    "name": "Greitspitzlift",
-   "s": "open"
+   "s": "closed"
   },
   "B5": {
    "name": "Sonnenbahn",
@@ -59,7 +59,7 @@
   },
   "C2": {
    "name": "Höllkarbahn",
-   "s": "open"
+   "s": "closed"
   },
   "C3": {
    "name": "Sassgalunbahn",
@@ -71,15 +71,15 @@
   },
   "C5": {
    "name": "Lange Wandbahn",
-   "s": "open"
+   "s": "closed"
   },
   "D1": {
    "name": "Palinkopfbahn",
-   "s": "open"
+   "s": "closed"
   },
   "D2": {
    "name": "Zeblasbahn",
-   "s": "open"
+   "s": "closed"
   },
   "E1": {
    "name": "Paznauner Thayabahn",
@@ -87,7 +87,7 @@
   },
   "E2": {
    "name": "Höllspitzbahn",
-   "s": "open"
+   "s": "closed"
   },
   "E3": {
    "name": "Bodenalpbahn",
@@ -95,11 +95,11 @@
   },
   "E4": {
    "name": "Gampenbahn",
-   "s": "open"
+   "s": "closed"
   },
   "E5": {
    "name": "Piz Val Grondabahn",
-   "s": "open"
+   "s": "closed"
   },
   "F1": {
    "name": "Velilleckbahn",
@@ -135,11 +135,11 @@
   },
   "N1": {
    "name": "Flimsattelbahn",
-   "s": "closed"
+   "s": "open"
   },
   "N2": {
    "name": "Visnitzbahn",
-   "s": "closed"
+   "s": "open"
   },
   "N3": {
    "name": "Milolift (Babylift)",
@@ -147,7 +147,7 @@
   },
   "N4": {
    "name": "Viderjochbahn 1",
-   "s": "closed"
+   "s": "open"
   },
   "N5": {
    "name": "Alp Trider Ecklift",
@@ -167,7 +167,7 @@
   },
   "O4": {
    "name": "Viderjochbahn 2",
-   "s": "closed"
+   "s": "open"
   },
   "P1": {
    "name": "Musellalift",
@@ -182,7 +182,7 @@
    "s": "closed"
   }
  },
- "resortUpdate": "2026-12-11T23:57:17",
+ "resortUpdate": "2026-12-12T09:59:05",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -202,7 +202,7 @@
   },
   "13|black": {
    "name": "start piste eleven",
-   "s": "open"
+   "s": "closed"
   },
   "13|red": {
    "name": "Greitspitze - Idalp",
@@ -210,23 +210,23 @@
   },
   "14a|black": {
    "name": "Greitspitz - Höllkar",
-   "s": "open"
+   "s": "closed"
   },
   "14b|black": {
    "name": "Greitspitze - Höllkar",
-   "s": "open"
+   "s": "closed"
   },
   "14c|black": {
    "name": "Greitspitze - Höllkar",
-   "s": "open"
+   "s": "closed"
   },
   "14|red": {
    "name": "Greitspitze - Idjoch",
-   "s": "open"
+   "s": "closed"
   },
   "15|black": {
    "name": "Greitspitze - Höllkar",
-   "s": "open"
+   "s": "closed"
   },
   "1a|red": {
    "name": "valley run - Pardatschgrat",
@@ -242,23 +242,23 @@
   },
   "20|black": {
    "name": "Palinkopf - Palinkopfbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "21|black": {
    "name": "Zeblasbahn mountain- Zeblasbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "22|blue": {
    "name": "Palinkopf - Palinkopfbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "23|blue": {
    "name": "Palinkopf valley - Höllboden",
-   "s": "open"
+   "s": "closed"
   },
   "24|red": {
    "name": "Höllkarbahn mountain - Höllkarbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "25|red": {
    "name": "Sassgalun - Höllboden",
@@ -294,23 +294,23 @@
   },
   "32|red": {
    "name": "Höllspitz - Restaurant Schwarzwand",
-   "s": "open"
+   "s": "closed"
   },
   "33|black": {
    "name": "Palinkopf - Paznauner Thaya",
-   "s": "open"
+   "s": "closed"
   },
   "34|black": {
    "name": "Höllspitz - Bodenalpbahn Bergstation",
-   "s": "open"
+   "s": "closed"
   },
   "34|red": {
    "name": "Höllspitz - Bodenalpbahn Bergstation",
-   "s": "open"
+   "s": "closed"
   },
   "35|black": {
    "name": "Höllspitz - Paznauner Thaya",
-   "s": "open"
+   "s": "closed"
   },
   "36|red": {
    "name": "Paznauner Thaya - Bodenalp",
@@ -322,7 +322,7 @@
   },
   "38|red": {
    "name": "Höllspitzbahn mountain - Gampen",
-   "s": "open"
+   "s": "closed"
   },
   "39|route": {
    "name": "Palinkopf - Gampenalp",
@@ -338,31 +338,31 @@
   },
   "40a|red": {
    "name": "Palinkopf - Gampenalp",
-   "s": "open"
+   "s": "closed"
   },
   "40b|blue": {
    "name": "Gampenbahn valley - Bodenalpe",
-   "s": "open"
+   "s": "closed"
   },
   "40c|red": {
    "name": "Gampenalp",
-   "s": "open"
+   "s": "closed"
   },
   "40|red": {
    "name": "Palinkopf - Gampenalp",
-   "s": "open"
+   "s": "closed"
   },
   "41|black": {
    "name": "Palinkopf - Piz Val Gronda Tal",
-   "s": "open"
+   "s": "closed"
   },
   "41|route": {
    "name": "Palinkopf - Piz Val Gronda Tal",
    "s": "closed"
   },
   "42|red": {
-   "name": "Piz Val Gronda mountain - Piz Val Gronda valley",
-   "s": "open"
+   "name": "Val Gronda mountain- Val Gronda valley",
+   "s": "closed"
   },
   "4a|black": {
    "name": "Velilleckbahn mountain - Velilleckbahn valley",
@@ -394,19 +394,19 @@
   },
   "62b|blue": {
    "name": "Viderjoch - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "62|blue": {
    "name": "Viderjoch - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "63|blue": {
    "name": "Idjoch - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "64|blue": {
    "name": "Idjoch - Salaas",
-   "s": "closed"
+   "s": "open"
   },
   "65a|red": {
    "name": "Visnitzbahn mountain - Alp Trida",
@@ -414,7 +414,7 @@
   },
   "65|red": {
    "name": "Visnitzbahn mountain - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "66|red": {
    "name": "Visnitzbahn mountain - Alp Bella",
@@ -422,7 +422,7 @@
   },
   "67|red": {
    "name": "Mullerbahn mountain - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "68a|red": {
    "name": "Muller mountain - Muller valley",
@@ -481,8 +481,8 @@
    "s": "closed"
   },
   "7a|black": {
-   "name": "Velilleckbahn valley - Pardatschgrat valley",
-   "s": "open"
+   "name": "Velill valley",
+   "s": "closed"
   },
   "7|red": {
    "name": "Velilltal - Velilleckbahn valley",
