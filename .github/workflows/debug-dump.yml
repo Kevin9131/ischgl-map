@@ -2,6 +2,8 @@ name: Debug page dump (temporary)
 on:
   push:
     branches: [claude/fix-status-scraper]
+permissions:
+  contents: write
 jobs:
   dump:
     runs-on: ubuntu-latest
@@ -14,7 +16,10 @@ jobs:
           curl -sSL -m 60 -A "$UA" -H "Accept-Language: en" -H "X-Requested-With: XMLHttpRequest" -o ajax.html "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=&sorting=status-desc&ajax=1" -w "ajax %{http_code} %{size_download}\n" || true
           curl -sSL -m 60 -A "$UA" -o feed.json "https://winter.intermaps.com/silvretta_arena/data?lang=en" -w "feed %{http_code} %{size_download} %{time_total}\n" || true
           ls -la
-      - uses: actions/upload-artifact@v4
+      - uses: actions/checkout@v4
         with:
-          name: dump
-          path: out
+          path: repo
+      - run: |
+          mkdir -p repo/debug && cp out/* repo/debug/ && cd repo
+          git config user.name "debug bot"; git config user.email "actions@users.noreply.github.com"
+          git add debug && git commit -m "debug dump [skip ci]" && git push
