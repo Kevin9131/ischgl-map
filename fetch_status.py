@@ -145,9 +145,62 @@ def rows(soup, panel_id):
     return out
 
 
+def icon_state(el):
+    """New ischgl.com layout (Dec 2026): status is an icon with a --open/--closed modifier class."""
+    ic = el.select_one(".facilities-accordion-item__status-icon") if el else None
+    cls = " ".join(ic.get("class") or []) if ic else ""
+    if "--open" in cls:
+        return "open"
+    if "--closed" in cls:
+        return "closed"
+    if "--prep" in cls or "--reserved" in cls:
+        return "prep"
+    return "unknown"
+
+
+def parse_accordion(soup):
+    """ischgl.com layout since Dec 2026: one accordion item per lift, its pistes inside it."""
+    lifts, slopes = {}, {}
+    for item in soup.select(".facilities-accordion-item"):
+        head = item.select_one(".facilities-accordion-item__header")
+        if not head:
+            continue
+        typ = head.select_one(".facilities-accordion-grid__typ")
+        name = head.select_one(".facilities-accordion-grid__name")
+        ref = " ".join(typ.get_text().split()) if typ else ""
+        if re.fullmatch(r"[A-P]\d{1,2}", ref):
+            st = icon_state(head.select_one(".facilities-accordion-grid__status"))
+            if ref not in lifts or st == "open":
+                lifts[ref] = {"name": name.get_text(strip=True) if name else "", "s": st}
+        for row in item.select(".facilities-accordion-item__slopes"):
+            typ = row.select_one(".facilities-accordion-grid__typ")
+            if not typ:
+                continue
+            letter = typ.select_one(".status__letter")
+            colour = LETTER.get(letter.get_text(strip=True) if letter else "", "other")
+            if letter:
+                letter.extract()
+            num = " ".join(typ.get_text().split()).rstrip(".")
+            title = row.select_one(".facilities-accordion-grid__name")
+            title = title.get_text(" ", strip=True) if title else ""
+            if not num:
+                continue
+            key = f"{num}|{colour}"
+            # piste 1 has two parts; the lower one (middle station -> Ischgl) is "1|red|low" in the app
+            if num == "1" and re.search(r"(middle station|mittelstation).*[-–]\s*ischgl", title, re.I):
+                key += "|low"
+            st = icon_state(row.select_one(".facilities-accordion-grid__status"))
+            # the same piste is listed under every lift that serves it; open wins
+            if key not in slopes or st == "open":
+                slopes[key] = {"name": title, "s": st}
+    return lifts, slopes
+
+
 def parse(html):
     soup = BeautifulSoup(html, "html.parser")
-    lifts, slopes = {}, {}
+    lifts, slopes = parse_accordion(soup)
+    if len(lifts) < 20:  # old table layout
+        lifts, slopes = {}, {}
     for tds in rows(soup, "facility-lifts"):
         ref = " ".join(tds[1].get_text().split())
         name = tds[2].get_text(strip=True)
