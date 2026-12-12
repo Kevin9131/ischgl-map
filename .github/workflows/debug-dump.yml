@@ -1,0 +1,20 @@
+name: Debug page dump (temporary)
+on:
+  push:
+    branches: [claude/fix-status-scraper]
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          mkdir out; cd out
+          UA="Mozilla/5.0 (personal piste-map status mirror; github.com/Kevin9131/ischgl-map)"
+          curl -sSL -m 60 -A "$UA" -H "Accept-Language: en" -o page.html "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities" -w "page %{http_code} %{size_download}\n" || true
+          curl -sSL -m 60 -A "$UA" -H "Accept-Language: en" -H "X-Requested-With: XMLHttpRequest" -o ajax.html "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities?type=&sorting=status-desc&ajax=1" -w "ajax %{http_code} %{size_download}\n" || true
+          curl -sSL -m 60 -A "$UA" -o feed.json "https://winter.intermaps.com/silvretta_arena/data?lang=en" -w "feed %{http_code} %{size_download} %{time_total}\n" || true
+          ls -la
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dump
+          path: out
