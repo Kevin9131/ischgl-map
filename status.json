@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-13T21:04+00:00",
+ "changed": "2026-12-15T00:56+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -31,7 +31,7 @@
   },
   "B4": {
    "name": "Greitspitzlift",
-   "s": "open"
+   "s": "closed"
   },
   "B5": {
    "name": "Sonnenbahn",
@@ -75,7 +75,7 @@
   },
   "D1": {
    "name": "Palinkopfbahn",
-   "s": "open"
+   "s": "closed"
   },
   "D2": {
    "name": "Zeblasbahn",
@@ -95,7 +95,7 @@
   },
   "E4": {
    "name": "Gampenbahn",
-   "s": "open"
+   "s": "closed"
   },
   "E5": {
    "name": "Piz Val Grondabahn",
@@ -159,7 +159,7 @@
   },
   "O1": {
    "name": "Greitspitzbahn",
-   "s": "closed"
+   "s": "open"
   },
   "O2": {
    "name": "Blais Grondalift",
@@ -167,7 +167,7 @@
   },
   "O4": {
    "name": "Viderjochbahn 2",
-   "s": "closed"
+   "s": "open"
   },
   "P1": {
    "name": "Musellalift",
@@ -182,7 +182,7 @@
    "s": "closed"
   }
  },
- "resortUpdate": "2026-12-13T22:01:09",
+ "resortUpdate": "2026-12-14T15:13:52",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -226,7 +226,7 @@
   },
   "15|black": {
    "name": "Greitspitze - Höllkar",
-   "s": "closed"
+   "s": "open"
   },
   "1a|red": {
    "name": "valley run - Pardatschgrat",
@@ -462,7 +462,7 @@
   },
   "70|red": {
    "name": "Greitspitze - Salaas",
-   "s": "closed"
+   "s": "open"
   },
   "71|blue": {
    "name": "Viderjochbahn mountain - Salaas",
