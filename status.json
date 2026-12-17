@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-17T12:36+00:00",
+ "changed": "2026-12-17T18:05+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -182,7 +182,7 @@
    "s": "closed"
   }
  },
- "resortUpdate": "2026-12-17T13:29:46",
+ "resortUpdate": "2026-12-17T18:57:30",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
