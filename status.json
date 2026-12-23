@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-22T20:02+00:00",
+ "changed": "2026-12-23T13:19+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-22T20:53:53",
+ "resortUpdate": "2026-12-23T14:06:12",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -366,7 +366,7 @@
   },
   "4a|black": {
    "name": "Velilleckbahn mountain - Velilleckbahn valley",
-   "s": "closed"
+   "s": "open"
   },
   "4|black": {
    "name": "F1 mountain - middle station A2",
