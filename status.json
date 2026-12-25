@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-24T19:38+00:00",
+ "changed": "2026-12-25T13:17+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -11,7 +11,7 @@
   },
   "A3": {
    "name": "Fimbabahn",
-   "s": "closed"
+   "s": "open"
   },
   "B1": {
    "name": "Velillbahn",
@@ -31,7 +31,7 @@
   },
   "B4": {
    "name": "Greitspitzlift",
-   "s": "open"
+   "s": "closed"
   },
   "B5": {
    "name": "Sonnenbahn",
@@ -127,27 +127,27 @@
   },
   "M1": {
    "name": "Grivaleabahn",
-   "s": "closed"
+   "s": "open"
   },
   "M2": {
    "name": "Mullerbahn",
-   "s": "closed"
+   "s": "open"
   },
   "N1": {
    "name": "Flimsattelbahn",
-   "s": "closed"
+   "s": "open"
   },
   "N2": {
    "name": "Visnitzbahn",
-   "s": "closed"
+   "s": "open"
   },
   "N3": {
    "name": "Milolift (Babylift)",
-   "s": "closed"
+   "s": "open"
   },
   "N4": {
    "name": "Viderjochbahn 1",
-   "s": "closed"
+   "s": "open"
   },
   "N5": {
    "name": "Alp Trider Ecklift",
@@ -155,19 +155,19 @@
   },
   "N6": {
    "name": "Alp Trider Sattelbahn",
-   "s": "closed"
+   "s": "open"
   },
   "O1": {
    "name": "Greitspitzbahn",
-   "s": "closed"
+   "s": "open"
   },
   "O2": {
    "name": "Blais Grondalift",
-   "s": "closed"
+   "s": "open"
   },
   "O4": {
    "name": "Viderjochbahn 2",
-   "s": "closed"
+   "s": "open"
   },
   "P1": {
    "name": "Musellalift",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-24T20:33:04",
+ "resortUpdate": "2026-12-25T14:14:13",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -394,19 +394,19 @@
   },
   "62b|blue": {
    "name": "Viderjoch - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "62|blue": {
    "name": "Viderjoch - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "63|blue": {
    "name": "Idjoch - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "64|blue": {
    "name": "Idjoch - Salaas",
-   "s": "closed"
+   "s": "open"
   },
   "65a|red": {
    "name": "Visnitzbahn mountain - Alp Trida",
@@ -414,19 +414,19 @@
   },
   "65|red": {
    "name": "Visnitzbahn mountain - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "66|red": {
    "name": "Visnitzbahn mountain - Alp Bella",
-   "s": "closed"
+   "s": "open"
   },
   "67|red": {
    "name": "Mullerbahn mountain - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "68a|red": {
    "name": "Muller mountain - Muller valley",
-   "s": "closed"
+   "s": "open"
   },
   "68b|red": {
    "name": "Muller mountain station - Alp Trida",
@@ -434,7 +434,7 @@
   },
   "68|red": {
    "name": "Muller mountain - Muller valley",
-   "s": "closed"
+   "s": "open"
   },
   "69a|blue": {
    "name": "Alp Trida Eck - Alp Trida",
@@ -462,27 +462,27 @@
   },
   "70|red": {
    "name": "Greitspitze - Salaas",
-   "s": "closed"
+   "s": "open"
   },
   "71|blue": {
    "name": "Viderjochbahn mountain - Salaas",
-   "s": "closed"
+   "s": "open"
   },
   "72a|red": {
    "name": "Idjoch - Salaas",
-   "s": "closed"
+   "s": "open"
   },
   "72|black": {
    "name": "Greitspitze - 72a",
-   "s": "closed"
+   "s": "open"
   },
   "76|red": {
    "name": "Grivaleabahn mountain - Gravaleabahn valley",
-   "s": "closed"
+   "s": "open"
   },
   "7a|black": {
-   "name": "Velilleckbahn valley - Pardatschgrat valley",
-   "s": "open"
+   "name": "Velill valley",
+   "s": "closed"
   },
   "7|red": {
    "name": "Velilltal - Velilleckbahn valley",
