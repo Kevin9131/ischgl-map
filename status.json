@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-25T19:25+00:00",
+ "changed": "2026-12-26T12:38+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -31,7 +31,7 @@
   },
   "B4": {
    "name": "Greitspitzlift",
-   "s": "closed"
+   "s": "open"
   },
   "B5": {
    "name": "Sonnenbahn",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-25T20:17:58",
+ "resortUpdate": "2026-12-26T13:28:45",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -342,7 +342,7 @@
   },
   "40b|blue": {
    "name": "Gampenbahn valley - Bodenalpe",
-   "s": "open"
+   "s": "closed"
   },
   "40c|red": {
    "name": "Gampenalp",
@@ -366,7 +366,7 @@
   },
   "4a|black": {
    "name": "Velilleckbahn mountain - Velilleckbahn valley",
-   "s": "closed"
+   "s": "open"
   },
   "4|black": {
    "name": "F1 mountain - middle station A2",
@@ -390,7 +390,7 @@
   },
   "62a|red": {
    "name": "Viderjoch - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "62b|blue": {
    "name": "Viderjoch - Alp Trida",
@@ -410,7 +410,7 @@
   },
   "65a|red": {
    "name": "Visnitzbahn mountain - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "65|red": {
    "name": "Visnitzbahn mountain - Alp Trida",
@@ -481,12 +481,12 @@
    "s": "open"
   },
   "7a|black": {
-   "name": "Velill valley",
-   "s": "closed"
+   "name": "Velilleckbahn valley - Pardatschgrat valley",
+   "s": "open"
   },
   "7|red": {
    "name": "Velilltal - Velilleckbahn valley",
-   "s": "closed"
+   "s": "open"
   },
   "80a|blue": {
    "name": "Samnaun valley – valley station Ravaisch",
@@ -498,11 +498,11 @@
   },
   "80c|red": {
    "name": "Zeblasbahn mountain station - Samnaun",
-   "s": "closed"
+   "s": "open"
   },
   "80|red": {
    "name": "slope to Samnaun village",
-   "s": "closed"
+   "s": "open"
   },
   "81|black": {
    "name": "Zeblasbahn mountain - Samnaun",
