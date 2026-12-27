@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-26T17:51+00:00",
+ "changed": "2026-12-27T12:50+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -31,7 +31,7 @@
   },
   "B4": {
    "name": "Greitspitzlift",
-   "s": "open"
+   "s": "closed"
   },
   "B5": {
    "name": "Sonnenbahn",
@@ -75,7 +75,7 @@
   },
   "D1": {
    "name": "Palinkopfbahn",
-   "s": "open"
+   "s": "closed"
   },
   "D2": {
    "name": "Zeblasbahn",
@@ -95,7 +95,7 @@
   },
   "E4": {
    "name": "Gampenbahn",
-   "s": "open"
+   "s": "closed"
   },
   "E5": {
    "name": "Piz Val Grondabahn",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-26T18:38:59",
+ "resortUpdate": "2026-12-27T13:39:51",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -342,7 +342,7 @@
   },
   "40b|blue": {
    "name": "Gampenbahn valley - Bodenalpe",
-   "s": "closed"
+   "s": "open"
   },
   "40c|red": {
    "name": "Gampenalp",
@@ -358,7 +358,7 @@
   },
   "41|route": {
    "name": "Palinkopf - Piz Val Gronda Tal",
-   "s": "closed"
+   "s": "open"
   },
   "42|red": {
    "name": "Val Gronda mountain- Val Gronda valley",
@@ -430,7 +430,7 @@
   },
   "68b|red": {
    "name": "Muller mountain station - Alp Trida",
-   "s": "closed"
+   "s": "open"
   },
   "68|red": {
    "name": "Muller mountain - Muller valley",
