@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-27T18:22+00:00",
+ "changed": "2026-12-28T15:52+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -27,11 +27,11 @@
   },
   "B3": {
    "name": "Idjochbahn",
-   "s": "open"
+   "s": "closed"
   },
   "B4": {
    "name": "Greitspitzlift",
-   "s": "open"
+   "s": "closed"
   },
   "B5": {
    "name": "Sonnenbahn",
@@ -47,7 +47,7 @@
   },
   "B8": {
    "name": "Gratbahn",
-   "s": "open"
+   "s": "closed"
   },
   "B9": {
    "name": "Förderband Übungsareal",
@@ -75,7 +75,7 @@
   },
   "D1": {
    "name": "Palinkopfbahn",
-   "s": "closed"
+   "s": "open"
   },
   "D2": {
    "name": "Zeblasbahn",
@@ -95,7 +95,7 @@
   },
   "E4": {
    "name": "Gampenbahn",
-   "s": "closed"
+   "s": "open"
   },
   "E5": {
    "name": "Piz Val Grondabahn",
@@ -103,11 +103,11 @@
   },
   "F1": {
    "name": "Velilleckbahn",
-   "s": "open"
+   "s": "closed"
   },
   "F2": {
    "name": "Pardoramabahn",
-   "s": "open"
+   "s": "closed"
   },
   "G1": {
    "name": "Übungslift Mathon",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-27T19:00:05",
+ "resortUpdate": "2026-12-28T16:41:43",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
