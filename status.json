@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-29T00:30+00:00",
+ "changed": "2026-12-29T14:43+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -27,11 +27,11 @@
   },
   "B3": {
    "name": "Idjochbahn",
-   "s": "closed"
+   "s": "open"
   },
   "B4": {
    "name": "Greitspitzlift",
-   "s": "closed"
+   "s": "open"
   },
   "B5": {
    "name": "Sonnenbahn",
@@ -47,7 +47,7 @@
   },
   "B8": {
    "name": "Gratbahn",
-   "s": "closed"
+   "s": "open"
   },
   "B9": {
    "name": "Förderband Übungsareal",
@@ -103,11 +103,11 @@
   },
   "F1": {
    "name": "Velilleckbahn",
-   "s": "closed"
+   "s": "open"
   },
   "F2": {
    "name": "Pardoramabahn",
-   "s": "closed"
+   "s": "open"
   },
   "G1": {
    "name": "Übungslift Mathon",
@@ -119,7 +119,7 @@
   },
   "L1": {
    "name": "Twinliner",
-   "s": "open"
+   "s": "closed"
   },
   "L2": {
    "name": "Luftseilbahn",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-29T01:22:07",
+ "resortUpdate": "2026-12-29T15:31:26",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -218,7 +218,7 @@
   },
   "14c|black": {
    "name": "Greitspitze - Höllkar",
-   "s": "closed"
+   "s": "open"
   },
   "14|red": {
    "name": "Greitspitze - Idjoch",
