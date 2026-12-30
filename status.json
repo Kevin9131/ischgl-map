@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-29T21:37+00:00",
+ "changed": "2026-12-30T13:50+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-29T22:31:45",
+ "resortUpdate": "2026-12-30T14:42:29",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -514,7 +514,7 @@
   },
   "9|black": {
    "name": "Flimjoch Mountain - Idalp",
-   "s": "closed"
+   "s": "open"
   }
  },
  "source": "https://winter.intermaps.com/silvretta_arena/data?lang=en"
