@@ -1,5 +1,5 @@
 {
- "changed": "2026-12-31T14:02+00:00",
+ "changed": "2026-12-31T20:55+00:00",
  "lifts": {
   "A1": {
    "name": "Silvrettabahn",
@@ -182,7 +182,7 @@
    "s": "open"
   }
  },
- "resortUpdate": "2026-12-31T14:57:07",
+ "resortUpdate": "2026-12-31T21:43:53",
  "slopes": {
   "10|red": {
    "name": "Flimjoch - Idalp",
@@ -242,15 +242,15 @@
   },
   "20|black": {
    "name": "Palinkopf - Palinkopfbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "21|black": {
    "name": "Zeblasbahn mountain- Zeblasbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "22|blue": {
    "name": "Palinkopf - Palinkopfbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "23|blue": {
    "name": "Palinkopf valley - Höllboden",
@@ -298,15 +298,15 @@
   },
   "33|black": {
    "name": "Palinkopf - Paznauner Thaya",
-   "s": "open"
+   "s": "closed"
   },
   "34|black": {
    "name": "Höllspitz - Bodenalpbahn Bergstation",
-   "s": "open"
+   "s": "closed"
   },
   "34|red": {
    "name": "Höllspitz - Bodenalpbahn Bergstation",
-   "s": "open"
+   "s": "closed"
   },
   "35|black": {
    "name": "Höllspitz - Paznauner Thaya",
@@ -322,7 +322,7 @@
   },
   "38|red": {
    "name": "Höllspitzbahn mountain - Gampen",
-   "s": "open"
+   "s": "closed"
   },
   "39|route": {
    "name": "Palinkopf - Gampenalp",
@@ -338,19 +338,19 @@
   },
   "40a|red": {
    "name": "Palinkopf - Gampenalp",
-   "s": "open"
+   "s": "closed"
   },
   "40b|blue": {
    "name": "Gampenbahn valley - Bodenalpe",
-   "s": "open"
+   "s": "closed"
   },
   "40c|red": {
    "name": "Gampenalp",
-   "s": "open"
+   "s": "closed"
   },
   "40|red": {
    "name": "Palinkopf - Gampenalp",
-   "s": "open"
+   "s": "closed"
   },
   "41|black": {
    "name": "Palinkopf - Piz Val Gronda Tal",
@@ -366,7 +366,7 @@
   },
   "4a|black": {
    "name": "Velilleckbahn mountain - Velilleckbahn valley",
-   "s": "open"
+   "s": "closed"
   },
   "4|black": {
    "name": "F1 mountain - middle station A2",
@@ -406,7 +406,7 @@
   },
   "64|blue": {
    "name": "Idjoch - Salaas",
-   "s": "open"
+   "s": "closed"
   },
   "65a|red": {
    "name": "Visnitzbahn mountain - Alp Trida",
@@ -470,7 +470,7 @@
   },
   "72a|red": {
    "name": "Idjoch - Salaas",
-   "s": "open"
+   "s": "closed"
   },
   "72|black": {
    "name": "Greitspitze - 72a",
@@ -498,11 +498,11 @@
   },
   "80c|red": {
    "name": "Zeblasbahn mountain station - Samnaun",
-   "s": "open"
+   "s": "closed"
   },
   "80|red": {
    "name": "slope to Samnaun village",
-   "s": "open"
+   "s": "closed"
   },
   "81|black": {
    "name": "Zeblasbahn mountain - Samnaun",
